@@ -92,7 +92,7 @@ All plugins will now appear in the **Available Plugins** tab of the Dalamud Plug
 
 <table>
     <tr>
-        <td width="80" align="center"><img src="https://raw.githubusercontent.com/MTVirux/MarketTerror/develop/images/icon.png" width="64" alt="Market Terror"></td>
+        <td width="80" align="center"><img src="https://raw.githubusercontent.com/MTVirux/MarketTerror/main/images/icon.png" width="64" alt="Market Terror"></td>
         <td>
         <h3><a href="https://github.com/MTVirux/MarketTerror">Market Terror</a> · <sub><a href="https://github.com/fmauNeko/MarketBoardPlugin">Original by fmauNeko</a></sub></h3>
         <ul>

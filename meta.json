@@ -4,7 +4,7 @@
     "plugins": ["GlamorousTerror"]
   },
   {
-    "repo": "https://raw.githubusercontent.com/MTVirux/MarketTerror/develop/repo.json",
+    "repo": "https://raw.githubusercontent.com/MTVirux/MarketTerror/main/repo.json",
     "plugins": ["MarketTerror"]
   },
   {
